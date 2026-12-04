@@ -399,6 +399,19 @@ export const WORKS: Work[] = [
     pos: "50% 60%",
     span: "",
   },
+  {
+    id: "avora",
+    title: "Avora Centro de Beleza",
+    tag: "Letreiro luminoso",
+    alt: "Letreiro redondo iluminado da Avora Centro de Beleza, instalado sobre painel rosa",
+    text: "Letreiro redondo com iluminação própria, instalado sobre painel em ACM rosa — identidade visual completa na entrada do salão.",
+    image: "avora-cover",
+    w: 576,
+    h: 768,
+    pos: "50% 45%",
+    span: "sm:row-span-2 lg:row-span-2",
+    video: true,
+  },
 ];
 
 /* ------------------------------------------------------------------ */
